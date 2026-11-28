@@ -1,0 +1,19 @@
+Models y libraries from the IA used
+-TensorFlow / Keras: To build, train and save the models (.keras).
+-CNN propia (red convolucional): first model, 3 convolutional layers, with 78% of precision
+-MobileNetV2 preentrained in ImageNet (transfer learning): second model, with fine adjustment, reachedd 84% of precision 
+-ImageDataGenerator: loader od pictures and rising of data like rotation, zoom, brightness etc
+
+Data Origin
+- Dataset from Kaggle: 
+
+
+Support and evaluation 
+- OpenCV: capture and camara visualization in live 
+- scikit-learn: report of clasification and confusion matrix 
+- Matplotlib: graphics and table of results 
+- Pillow: reads the most common picture format 
+- Python 3.10 y Visual Studio Code: language and editor 
+
+IA assistant that helped to make the code:
+To make the scripts (and update the code), depure the errors and interpreter the confusion matrix Claude (anthropic) was used.
