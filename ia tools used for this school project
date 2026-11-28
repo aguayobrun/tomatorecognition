@@ -5,7 +5,9 @@ Models y libraries from the IA used
 -ImageDataGenerator: loader od pictures and rising of data like rotation, zoom, brightness etc
 
 Data Origin
-- Dataset from Kaggle: 
+- Datasets from Kaggle: 
+Plant disease detection from Karagwa Ann Treasure 
+Tomato leaf disease Detection from kaustubh b 
 
 
 Support and evaluation 
